@@ -1,0 +1,176 @@
+gi_id,label,especie,produto,category,date
+CET165,Vale dos Vinhedos (IP),IP,"Vinhos finos (tintos, brancos, rosados, leves, espumantes, moscatel espumante e licorosos)",Wine,2002/11/19
+CET127,Região do Cerrado Mineiro (IP),IP,Café arábica (grão cru),Coffee,2005/04/14
+CET091,Pampa Gaúcho da Campanha Meridional,IP,Carne bovina (e derivados),Meat products,2006/12/12
+CET096,Paraty (DO cachaça),DO,Cachaça de alambique,Cachaça & spirits,2007/07/10
+CET162,Vale do Sinos,IP,"Couro acabado (para calçados, acessórios, vestuário e estofamento)","Manufactures, minerals & services",2009/05/19
+CET163,Vale do Submédio São Francisco,IP,Uvas finas de mesa e mangas,"Fruits, vegetables & grains",2009/07/07
+CET101,Pinto Bandeira,IP,Vinhos finos tranquilos e espumantes (natural e moscatel),Wine,2010/07/13
+CET060,Litoral Norte Gaúcho,DO,Arroz (beneficiado),"Fruits, vegetables & grains",2010/08/24
+CET067,Mantiqueira de Minas,DO,"Café arábica (verde, torrado em grão, torrado e moído)",Coffee,2011/05/31
+CET040,Costa Negra,DO,Camarão marinho cultivado (lotes e produtos elaborados),Fish & seafood,2011/08/16
+CET098,Pelotas,IP,"Doces tradicionais de confeitaria e de frutas (quindim, bem-casado, ninho, pastel de Santa Clara, fatias de Braga, doces cristalizados etc.)",Processed foods & beverages,2011/08/30
+CET057,Jalapão (Região do),IP,Artesanato em capim dourado,Crafts & textiles,2011/08/30
+CET051,Goiabeiras,IP,Panelas de barro,Crafts & textiles,2011/10/04
+CET150,Serro,IP,Queijo Minas Artesanal (leite cru),Cheese,2011/12/13
+CET050,Franca,IP,Calçados (sobretudo masculinos),"Manufactures, minerals & services",2012/02/07
+CET141,São João del-Rei,IP,Peças artesanais em estanho (pewter),Crafts & textiles,2012/02/07
+CET166,Vales da Uva Goethe,DO,"Vinhos brancos, leves, espumantes e licorosos da uva Goethe",Wine,2012/02/14
+CET027,Canastra (queijo),IP,Queijo Minas Artesanal (leite cru),Cheese,2012/03/13
+CET097,Pedro II (opala preciosa),IP,Opalas preciosas e joias artesanais de opala,Crafts & textiles,2012/04/03
+CET131,Região Pedra Cinza Rio de Janeiro,DO,"Gnaisse 'Pedra Cinza' (lajinhas, placas, chapas, blocos)","Manufactures, minerals & services",2012/05/22
+CET130,Região Pedra Carijó Rio de Janeiro,DO,"Gnaisse 'Pedra Carijó' (lajinhas, placas, chapas, blocos)","Manufactures, minerals & services",2012/05/22
+CET132,Região Pedra Madeira Rio de Janeiro,DO,"Gnaisse 'Pedra Madeira' (lajinhas, placas, chapas, blocos)","Manufactures, minerals & services",2012/05/22
+CET018,Cachoeiro de Itapemirim,IP,"Mármore (blocos, chapas e produtos acabados)","Manufactures, minerals & services",2012/05/29
+CET066,Manguezais de Alagoas,DO,Extrato de própolis vermelha,Honey,2012/07/17
+CET058,Linhares,IP,Amêndoas de cacau,Cocoa & forest products,2012/07/31
+CET164,Vale dos Vinhedos (DO),DO,Vinhos finos tintos e brancos secos e espumantes finos (método tradicional),Wine,2012/09/25
+CET083,Norte Pioneiro do Paraná,IP,Café (verde em grão; torrado em grão ou torrado e moído),Coffee,2012/09/25
+CET094,Paraíba (algodão colorido),IP,"Têxteis de algodão naturalmente colorido (vestuário, decoração, acessórios, cama, mesa e banho)",Crafts & textiles,2012/10/16
+CET121,Região de Salinas,IP,Cachaça de alambique,Cachaça & spirits,2012/10/16
+CET004,Altos Montes,IP,Vinhos finos tranquilos e espumantes (fino e moscatel),Wine,2012/12/11
+CET108,Porto Digital,IP,Serviços de tecnologia da informação e comunicação (TIC),"Manufactures, minerals & services",2012/12/11
+CET045,Divina Pastora,IP,Renda irlandesa (renda de agulha em lacê),Crafts & textiles,2012/12/26
+CET145,São Tiago,IP,Biscoito artesanal,Processed foods & beverages,2013/02/05
+CET081,Mossoró,IP,"Melão (amarelo, cantaloupe, charentais, gália, orange, pele de sapo, honey dew)","Fruits, vegetables & grains",2013/09/17
+CET002,Alta Mogiana,IP,"Cafés especiais (arábica) em grão cru, torrado ou moído",Coffee,2013/09/17
+CET031,Cariri Paraibano,IP,Renda renascença,Crafts & textiles,2013/09/24
+CET078,Monte Belo,IP,Vinhos finos tranquilos e espumantes (fino e moscatel),Wine,2013/10/01
+CET126,Região do Cerrado Mineiro (DO),DO,"Café arábica (verde, torrado em grão ou moído)",Coffee,2013/12/31
+CET099,Piauí (cajuína),IP,Cajuína (suco de caju clarificado e cozido),Processed foods & beverages,2014/08/26
+CET136,Rio Negro,IP,Peixes ornamentais,Fish & seafood,2014/09/09
+CET076,Microrregião Abaíra,IP,Cachaça,Cachaça & spirits,2014/10/14
+CET093,Pantanal,IP,Mel,Honey,2015/03/10
+CET048,Farroupilha,IP,"Vinhos moscatéis (espumante, fino branco, frisante, licoroso, mistela e brandy)",Wine,2015/07/14
+CET088,Ortigueira,DO,Mel,Honey,2015/09/01
+CET068,Maracaju,IP,Linguiça (carne bovina),Meat products,2015/11/24
+CET119,Região de Mara Rosa,IP,Açafrão (Curcuma longa),Spices & herbs,2016/02/02
+CET115,Região das Lagoas Mundaú-Manguaba,IP,Bordado filé (rede e bordado),Crafts & textiles,2016/04/19
+CET032,Carlópolis,IP,Goiaba (in natura),"Fruits, vegetables & grains",2016/05/17
+CET120,Região de Pinhal,IP,"Café arábica (verde, torrado em grão, torrado e moído)",Coffee,2016/07/19
+CET114,Região da Própolis Verde de Minas Gerais,DO,Própolis verde in natura e extrato,Honey,2016/09/06
+CET134,Região São Bento de Urânia,IP,Inhame,"Fruits, vegetables & grains",2016/09/20
+CET071,Marialva,IP,Uva fina de mesa (Vitis vinifera),"Fruits, vegetables & grains",2017/06/27
+CET144,São Matheus,IP,"Erva-mate (sementes, mudas, cancheada, chimarrão, tereré e chá mate)",Cocoa & forest products,2017/06/27
+CET086,Oeste do Paraná,IP,Mel de Apis mellifera (africanizada) e de jataí (Tetragonisca angustula),Honey,2017/07/04
+CET042,Cruzeiro do Sul,IP,Farinha de mandioca,Processed foods & beverages,2017/08/22
+CET074,Maués,IP,"Guaraná em rama (grãos torrados), em pó e em bastão",Cocoa & forest products,2018/01/16
+CET039,Colônia Witmarsum,IP,Queijo colonial (com ou sem pimenta) de leite pasteurizado,Cheese,2018/04/24
+CET153,Sul da Bahia (cacau),IP,Amêndoas de cacau,Cocoa & forest products,2018/04/24
+CET167,Venda Nova do Imigrante,IP,Socol (embutido curado de lombo suíno),Meat products,2018/06/12
+CET116,Região de Corupá,DO,Banana (subgrupo Cavendish) e derivados — 'Doce por Natureza',"Fruits, vegetables & grains",2018/08/28
+CET139,Sabará,IP,"Derivados de jabuticaba (licor, geleia, molho, casca cristalizada, compota)",Processed foods & beverages,2018/10/23
+CET156,Tomé-Açu,IP,Cacau (amêndoas fermentadas e secas),Cocoa & forest products,2019/01/29
+CET085,Oeste da Bahia,IP,Café arábica (cru),Coffee,2019/05/14
+CET102,Pirenópolis,IP,Joias artesanais em prata,Crafts & textiles,2019/07/09
+CET157,Uarini,IP,"Farinha de mandioca (tipos filé, ovinha, ova e amarela)",Processed foods & beverages,2019/08/27
+CET028,Capanema,IP,Melado batido e melado escorrido,Processed foods & beverages,2019/12/17
+CET025,Campos de Cima da Serra,DO,Queijo artesanal serrano (leite cru),Cheese,2020/03/03
+CET023,Campanha Gaúcha,IP,Vinhos finos tranquilos e espumantes,Wine,2020/05/05
+CET084,Novo Remanso,IP,Abacaxi in natura e/ou industrializado,"Fruits, vegetables & grains",2020/06/09
+CET022,Caicó,IP,"Bordado (à mão, à máquina de pedal ou a motor)",Crafts & textiles,2020/06/23
+CET109,Porto Ferreira,IP,Cerâmica branca (louça de mesa e decorativa),"Manufactures, minerals & services",2020/09/08
+CET155,Terra Indígena Andirá-Marau,DO,Waraná (guaraná nativo) em grãos e pão de waraná,Cocoa & forest products,2020/10/20
+CET024,Campo das Vertentes,IP,"Café (grãos crus, beneficiados, torrados e moídos)",Coffee,2020/11/24
+CET072,Matas de Minas,IP,"Café (grãos crus, beneficiados, torrados e moídos)",Coffee,2020/12/15
+CET005,Antonina,IP,Bala de banana,Processed foods & beverages,2020/12/29
+CET029,Caparaó,DO,"Café arábica (verde, torrado e moído)",Coffee,2021/02/02
+CET069,Marajó,IP,Queijo artesanal (tipos creme e manteiga; leite de búfala ou misto),Cheese,2021/03/23
+CET077,Montanhas do Espírito Santo,DO,"Café arábica (cru, torrado, torrado e moído)",Coffee,2021/05/04
+CET046,Espírito Santo (café conilon),IP,"Café conilon (Coffea canephora) cru, torrado, moído e solúvel",Coffee,2021/05/11
+CET015,Bragança,IP,Farinha de mandioca,Processed foods & beverages,2021/05/18
+CET056,Jaguaruana,IP,Redes de dormir (dez tipos),Crafts & textiles,2021/05/25
+CET073,Matas de Rondônia,DO,Café em grão Robustas Amazônicos (Coffea canephora),Coffee,2021/06/01
+CET052,Gramado,IP,"Chocolates artesanais (barras, figuras, bombons, trufas, drágeas e outros)",Processed foods & beverages,2021/06/15
+CET169,Vinhos de Altitude de Santa Catarina,IP,"Vinhos finos e nobres, licorosos, espumantes naturais, moscatel espumante e brandy",Wine,2021/06/29
+CET063,Mamirauá,DO,Pirarucu manejado (Arapaima gigas),Fish & seafood,2021/07/13
+CET105,Planalto Sul Brasileiro,DO,Mel de melato da bracatinga (honeydew),Honey,2021/07/20
+CET123,Região de São Joaquim (maçã Fuji),DO,"Maçã Fuji (e clones), in natura","Fruits, vegetables & grains",2021/08/03
+CET135,Resende Costa,IP,"Artesanato em tear manual (tapetes, colchas, mantas, jogos americanos)",Crafts & textiles,2021/08/10
+CET082,Norte de Minas (mel de aroeira),DO,Mel de aroeira (monofloral e melato),Honey,2022/02/01
+CET104,Planalto Norte Catarinense,DO,"Erva-mate (cancheada e produtos para chimarrão, chás e tereré)",Cocoa & forest products,2022/05/24
+CET124,Região de Tanguá,DO,"Laranjas (Citrus sinensis) Seleta, Natal Folha Murcha e Natal Comum","Fruits, vegetables & grains",2022/07/26
+CET122,Região de São Gotardo,IP,"Abacate, alho, batata e cenoura","Fruits, vegetables & grains",2022/08/23
+CET128,Região do Jaíba,IP,"Banana (prata e cavendish), manga palmer, mamão formosa e lima ácida tahiti","Fruits, vegetables & grains",2022/09/27
+CET079,Morango Norte Pioneiro,IP,Morango (in natura),"Fruits, vegetables & grains",2022/10/04
+CET011,Bituruna,IP,Vinhos de mesa (Bordô e Casca Dura/Goethe),Wine,2022/10/18
+CET161,Vale do São Francisco (vinhos),IP,"Vinho fino, vinho nobre, espumante natural e moscatel espumante",Wine,2022/11/01
+CET047,Espírito Santo (pimenta-do-reino),IP,Pimenta-do-reino,Spices & herbs,2022/11/08
+CET117,Região de Garça,IP,"Café arábica (cru, torrado, torrado e moído)",Coffee,2022/11/22
+CET003,Altos de Pinto Bandeira,DO,Espumante natural (método tradicional),Wine,2022/11/29
+CET059,Litoral do Paraná (barreado),IP,Barreado (cozido de carne bovina servido com farinha de mandioca),Processed foods & beverages,2022/12/06
+CET010,Birigui,IP,Calçado infantil,"Manufactures, minerals & services",2023/03/21
+CET158,Uva Niágara Rosada de Jundiahy,IP,Uva de mesa Niágara Rosada,"Fruits, vegetables & grains",2023/04/04
+CET143,São Mateus,IP,"Pimenta-rosa (fruto da aroeira, Schinus terebinthifolia)",Spices & herbs,2023/07/18
+CET151,Sudoeste de Minas,IP,"Café arábica (grãos crus, beneficiados, torrados e moídos)",Coffee,2023/07/25
+CET033,Cerrado (queijo),IP,Queijo Minas Artesanal (leite cru),Cheese,2023/08/01
+CET160,Vale do Jamari,IP,Tambaqui (Colossoma macropomum) in natura e processado,Fish & seafood,2023/08/15
+CET049,Feijó,IP,Açaí (fruto e polpa),Cocoa & forest products,2023/09/12
+CET026,Canastra (café),DO,"Café (grãos crus, beneficiados, torrados e moídos)",Coffee,2023/09/19
+CET137,Rondônia,IP,Cacau em amêndoas (Theobroma cacao),Cocoa & forest products,2023/11/14
+CET080,Morretes,IP,Cachaça e aguardente de cana,Cachaça & spirits,2023/12/05
+CET065,Mandirituba,IP,Camomila desidratada (Matricaria recutita),Spices & herbs,2024/01/23
+CET012,Blumenau (linguiça),IP,Linguiça de carne suína pura e defumada,Meat products,2024/02/06
+CET038,Codajás,IP,Açaí (fruto),Cocoa & forest products,2024/03/26
+CET168,Viçosa do Ceará,IP,"Cachaça (prata, envelhecida, premium e extra premium)",Cachaça & spirits,2024/04/24
+CET133,Região Pedra São Thomé,DO,Quartzito (placas e lajotas),"Manufactures, minerals & services",2024/07/09
+CET062,Luiz Alves (cachaça e aguardente),DO,Cachaça (de caldo) e aguardente (de melado de cana),Cachaça & spirits,2024/08/06
+CET113,Raposa,IP,Panela de barro,Crafts & textiles,2024/08/13
+CET146,Sapê do Norte,IP,Beiju (goma e massa de mandioca),Processed foods & beverages,2024/08/20
+CET008,Autazes,IP,Queijo coalho (leite bovino e bubalino),Cheese,2024/09/10
+CET036,Chapada Diamantina,DO,"Café arábica (cru, torrado, torrado e moído)",Coffee,2024/10/15
+CET129,Região dos Inhamuns (algodão),IP,Algodão agroecológico (pluma),"Fruits, vegetables & grains",2024/10/29
+CET055,Jaguaribe,IP,Renda filé,Crafts & textiles,2024/11/12
+CET110,Porto Grande,IP,Abacaxi (variedade Pérola),"Fruits, vegetables & grains",2024/11/26
+CET159,Vale da Grama,IP,"Café arábica (cru, torrado, torrado e moído)",Coffee,2024/12/03
+CET061,Luiz Alves (banana),IP,Banana in natura (Musa sp.),"Fruits, vegetables & grains",2024/12/10
+CET043,Curitiba (broas de centeio),IP,"Broas de centeio (caseira ou mista, preta e úmida)",Processed foods & beverages,2025/01/14
+CET111,Prudentópolis,IP,Cracóvia (embutido defumado de pernil suíno),Meat products,2025/01/21
+CET118,Região de Machadinho (erva-mate),IP,"Erva-mate (cancheada, chimarrão, tereré, chá mate tostado, sementes e mudas)",Cocoa & forest products,2025/02/04
+CET170,Vinhos de Inverno Sul de Minas,IP,"Vinhos finos e nobres secos (tinto, branco e rosado) de colheita de inverno",Wine,2025/02/11
+CET054,Inhamuns,IP,Mel de aroeira (monofloral e melato),Honey,2025/03/11
+CET009,Bailique,IP,Açaí (fruto),Cocoa & forest products,2025/04/08
+CET001,Alegria,IP,"Cerâmica artesanal (panelas, jarros, potes, luminárias etc.)",Crafts & textiles,2025/04/24
+CET095,Paranacity,IP,"Urucum (sementes, Bixa orellana)",Spices & herbs,2025/05/06
+CET044,Curitiba (carne de onça),IP,Carne de onça (carne bovina crua temperada sobre broa de centeio),Processed foods & beverages,2025/05/20
+CET021,Café de Torrinha,IP,"Café arábica (em grão, cru ou torrado, e moído)",Coffee,2025/06/03
+CET152,Sudoeste do Paraná (queijo colonial),IP,"Queijo colonial (leite de vaca cru ou pasteurizado, maturado)",Cheese,2025/06/17
+CET064,Mandaguari,DO,Café,Coffee,2025/07/01
+CET041,Cristalina,IP,Cristais (quartzo),"Manufactures, minerals & services",2025/07/15
+CET034,Cerro Azul,IP,Tangerina ponkan (Citrus reticulata),"Fruits, vegetables & grains",2025/07/29
+CET147,Saubara,IP,"Renda de bilro (peças de vestuário e cama, mesa e banho)",Crafts & textiles,2025/08/12
+CET075,Mel do Vale do Paraíba,IP,Mel de Apis mellifera,Honey,2025/08/26
+CET006,Aquiraz,IP,Renda de bilro,Crafts & textiles,2025/09/16
+CET019,Café Arábica da Nova Alta Paulista,IP,"Café arábica (cru, torrado, torrado e moído)",Coffee,2025/10/07
+CET100,Pindoguaba,IP,Artesanato de fibra de croá (Neoglaziovia variegata),Crafts & textiles,2025/10/14
+CET016,Cabaraquara (ostras),IP,Ostras nativas cultivadas (Crassostrea brasiliana e C. rhizophorae),Fish & seafood,2025/10/28
+CET090,Palmito Pupunha do Vale do Ribeira,IP,"Palmito pupunha (em haste, minimamente processado e em conserva)",Cocoa & forest products,2025/11/18
+CET149,Serra do Mel,IP,Castanha de caju (amêndoa beneficiada),"Fruits, vegetables & grains",2025/11/25
+CET013,Boa Vista do Ramos,IP,Mel de abelhas nativas sem ferrão,Honey,2025/12/02
+CET007,Areia,IP,"Cachaça (prata, armazenada, envelhecida, premium e extra premium)",Cachaça & spirits,2025/12/09
+CET087,Orizona,IP,Cachaça (aguardente de cana),Cachaça & spirits,2025/12/09
+CET030,Carambeí,IP,Tortas (doces e salgadas),Processed foods & beverages,2026/01/21
+CET148,Serra de Apucarana,DO,Café (grão e torrado),Coffee,2026/01/27
+CET140,Santana do São Francisco,IP,"Artesanato de barro (filtros, moringas, esculturas, utilitários)",Crafts & textiles,2026/02/03
+CET014,Bom Jesus da Lapa,IP,Banana (Musa spp.),"Fruits, vegetables & grains",2026/02/10
+CET154,Taubaté (figuras de argila),IP,Figuras de argila (figureiras),Crafts & textiles,2026/02/18
+CET035,Chapada de Minas,IP,"Café (grãos crus, beneficiados, torrados e moídos)",Coffee,2026/02/24
+CET020,Café da Serra de Baturité,IP,"Café arábica (cru, torrado e moído)",Coffee,2026/03/03
+CET112,Querência do Norte,DO,Ginseng brasileiro (raiz seca de Pfaffia glomerata),Spices & herbs,2026/05/05
+CET107,Pontal do Paraná (couro de peixe),IP,Couro de peixe curtido com tanino vegetal,Crafts & textiles,2026/05/12
+CET142,São Joaquim (frescal),IP,Frescal (carne bovina salgada e dessecada),Meat products,2026/05/19
+CET037,Circuito das Águas Paulista (café),IP,"Café arábica (cru, torrado em grão ou moído)",Coffee,2026/05/26
+CET092,Panambi (Käsekuchen),IP,Käsekuchen (bolo de queijo fresco Kässchmier),Processed foods & beverages,2026/06/02
+CET089,Palmeira (pão no bafo),IP,"Pão no bafo (carne suína, repolho ou couve e pães cozidos no vapor)",Processed foods & beverages,2026/06/16
+CET103,Planalto Catarinense (alho roxo),DO,Alho roxo (grupo Chonan),"Fruits, vegetables & grains",2026/06/23
+CET017,Cachaça do Circuito das Águas Paulista,IP,Cachaça de alambique,Cachaça & spirits,2026/07/21
+CET053,Guarapuava,IP,Cervejas artesanais,Processed foods & beverages,2026/08/04
+CET138,Rosário,IP,"Cerâmica artesanal (utilitária, decorativa e simbólica)",Crafts & textiles,2026/09/01
+CET125,Região do Cará,IP,Polvilho (amido de mandioca),Processed foods & beverages,2026/09/15
+CET070,Maranhão (tiquira),IP,Tiquira (aguardente de mandioca),Cachaça & spirits,2026/09/22
+CET106,Poção,IP,Renda renascença (peças artesanais),Crafts & textiles,2026/09/29
+INPI171,Vale do Ribeira-SP,IP,Banana Cavendish e Prata (Musa spp.),"Fruits, vegetables & grains",2026/04/14
+INPI172,Capanema — mel,DO,Mel de abelha,Honey,2026/10/20
+INPI173,Nova Friburgo,IP,Lingerie,Crafts & textiles,2026/10/27
+INPI174,Alto do Moura,IP,Artesanato em barro,Crafts & textiles,2026/11/24
+INPI175,Pombos,IP,Abacaxi (Ananas comosus),"Fruits, vegetables & grains",2026/12/29

@@ -1,0 +1,19 @@
+ATLAS DAS INDICAÇÕES GEOGRÁFICAS BRASILEIRAS — atualização de 30/12/2026
+Abra Atlas_IGs_175.html em um navegador. O mapa usa geometrias incorporadas, sem tiles do OpenStreetMap.
+
+Cadastro: 175 registros nacionais (140 IP, 35 DO), 2.405 vínculos IG–município, 1.946 municípios distintos, 370 com mais de uma IG, 166 conjuntos municipais distintos. 3.624 municípios sem vínculo na base.
+Capanema: mel de abelha DO; melado batido e escorrido IP, conforme registro INPI BR402015000009-6. A indicação da autora de que ambas são DO diverge do cadastro oficial consultado e exige confirmação mediante ato posterior de alteração.
+O polígono de Alto do Moura representa Caruaru como aproximação municipal, não os limites legais do bairro. As geometrias do atlas são aproximações municipais; não devem ser usadas como delimitações oficiais. Pombos: município informado pela autora, reconhecimento confirmado pelo INPI.
+CET = Caderno de Especificações Técnicas.
+
+Registry_175.csv: cadastro nominal.
+Links_175.csv: vínculos territoriais.
+Municipal_175.csv: base municipal integrada.
+Update_sources.csv: fontes e ressalvas dos novos registros.
+GI_annual_175.csv: séries de uso do solo agregadas por IG.
+IGs_175_web.geojson: geometrias simplificadas para visualização, não delimitacões legais.
+Comparison_175.csv/pdf/png: comparação de vegetação nativa entre municípios atualmente com e sem IG, 1985–2025. Municípios são contados uma vez; há uma média municipal, uma ponderada pela área observada e uma padronizada por macrorregião × bioma predominante usando estratos com suporte em ambos os grupos. Não constitui estimativa causal, nem comparação especificamente com municípios vizinhos.
+A média das IGs atribui peso igual a cada registro; não é uma área territorial nacional sem duplicação. 
+MapBiomas: café quase ausente em três IGs, o que não demonstra ausência de cultivo e requer validação independente por dados de produção. Não foram imputadas áreas.
+
+Escopo: atualização do atlas e bases analíticas associadas; o manuscrito anterior para Environmental Development ainda precisa ser sincronizado com o cadastro de 175 registros e suas análises específicas. 

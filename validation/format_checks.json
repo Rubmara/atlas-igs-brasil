@@ -1,0 +1,20 @@
+[
+  {
+    "format": "GeoPackage",
+    "features": 175,
+    "valid": 175,
+    "nonempty": 175,
+    "topologically_equivalent": 175,
+    "attributes_checked": 41,
+    "max_absolute_numeric_difference": 0
+  },
+  {
+    "format": "Shapefile",
+    "features": 175,
+    "valid": 175,
+    "nonempty": 175,
+    "topologically_equivalent": 175,
+    "attributes_checked": 40,
+    "max_absolute_numeric_difference": 9.094947017729282e-13
+  }
+]

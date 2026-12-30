@@ -1,0 +1,147 @@
+dataset,field,description_pt,description_en,unit_or_type,notes
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,gi_id,Identificador interno da IG,Internal GI identifier,ID,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,gi_nome,Nome da IG,GI name,text,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,produto_servico,Produto ou serviço registrado,Registered product or service,text,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,especie,Modalidade IP ou DO,Registration modality IP or DO,category,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,uf,Siglas de unidades federativas,State abbreviations,text,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,categoria,Categoria agregada em português,Aggregated category in Portuguese,category,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,source,Fonte integrada do inventário,Integrated inventory source,text,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,n_municipalities,Número de municípios vinculados,Number of linked municipalities,count,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,area_ibge_km2,Área municipal IBGE,IBGE municipal area,km²,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,area_geometry_km2,Área geométrica informada no insumo,Geometry area reported by input,km²,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,nat1985,Vegetação nativa em 1985,Native vegetation in 1985,%,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,nat2025,Vegetação nativa em 2025,Native vegetation in 2025,%,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,nat_delta,Variação de vegetação nativa 2025−1985,Native vegetation change 2025−1985,pp,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,farm2025,Área agropastoril em 2025,Farming area in 2025,%,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,obs_ha,Área observada em 2025,Observed area in 2025,ha,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,coffee_pct,Classe café em 2025,Coffee class in 2025,%,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,pasture_pct,Pastagem em 2025,Pasture in 2025,%,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,pop2025,População 2025 dos municípios vinculados,2025 population of linked municipalities,persons,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,gdp2023,PIB 2023 dos municípios vinculados,2023 GDP of linked municipalities,thousand BRL,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,legal_km2,Área legal quando informada,Legal area when reported,km²,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,label,Rótulo de cadastro,Registry label,text,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,category,Categoria agregada em inglês,Aggregated category in English,category,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,boundary_method,Método de aproximação espacial,Spatial approximation method,text,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,uf_codes,Códigos de unidades federativas,State codes,ID,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,n_landuse_municipalities,Municípios com dados de uso da terra,Municipalities with land-use data,count,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,n_shared_municipalities,Municípios compartilhados com outras IGs,Municipalities shared with other GIs,count,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,area_municipal_ibge_km2,Área municipal IBGE,IBGE municipal area,km²,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,area_mapbiomas_km2,Área observada MapBiomas,MapBiomas observed area,km²,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,native_pct_2025,Vegetação nativa em 2025,Native vegetation in 2025,%,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,native_pct_1985,Vegetação nativa em 1985,Native vegetation in 1985,%,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,native_change_pp,Variação de vegetação nativa,Native vegetation change,pp,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,agropastoral_pct_2025,Área agropastoril 2025,Farming area in 2025,%,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,geometry_repaired,Indicador legado de reparo geométrico,Legacy geometry repair flag,flag,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,rotulo_mapa,Rótulo exibido no mapa,Map label,text,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,fonte_territorial,Fonte territorial,Territorial source,text,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,fonte_geometria,Fonte geométrica,Geometry source,text,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,conferencia_documental,Conferência documental declarada,Reported documentary check,text,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,status_revisao,Situação da revisão,Review status,text,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,observacoes,Observações integrais (omitidas no DBF),Complete notes (omitted in DBF),text,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,data_revisao,Data de revisão registrada,Recorded review date,date text,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+IGs_175_web.geojson / IGs_175.gpkg / IGs_175_attributes.csv,data_concessao,Data da concessão quando fornecida,Grant date when provided,date text,Source attribute; see DBF mapping / atributo original; ver mapa DBF
+Comparison_175.csv,Year,Ano da observação,Observation year,year,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Comparison_175.csv,Group,Grupo de municípios com/sem IG,Municipal group with/without GI,category,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Comparison_175.csv,N,Número de municípios no grupo,Number of municipalities in group,count,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Comparison_175.csv,Equal municipal mean (%),Média municipal simples de vegetação nativa,Equal municipal mean of native vegetation,%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Comparison_175.csv,Area-weighted (%),Média ponderada pela área observada,Observed-area weighted native vegetation mean,%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Comparison_175.csv,Context standardized (%),Média de vegetação nativa padronizada por contexto,Context-standardized native vegetation mean,%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Comparison_175.csv,Common support N,Municípios em estratos de suporte comum,Municipalities in common-support strata,count,"Blank means missing or not applicable, not zero / vazio não significa zero"
+GI_annual_175.csv,gi_id,Identificador interno da IG,Internal GI identifier,ID,"Blank means missing or not applicable, not zero / vazio não significa zero"
+GI_annual_175.csv,Year,Ano da observação,Observation year,year,"Blank means missing or not applicable, not zero / vazio não significa zero"
+GI_annual_175.csv,Observed area ha,Área observada,Observed area,ha,"Blank means missing or not applicable, not zero / vazio não significa zero"
+GI_annual_175.csv,Native vegetation ha,Área de vegetação nativa,Native vegetation area,ha,"Blank means missing or not applicable, not zero / vazio não significa zero"
+GI_annual_175.csv,Native vegetation (%),Vegetação nativa (% da área observada),Native vegetation (% observed area),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+GI_annual_175.csv,Farming (%),Agropastoril (% da área observada),Farming (% observed area),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+GI_annual_175.csv,Forest & savanna,Florestas e savanas,Forest & savanna,ha,"Blank means missing or not applicable, not zero / vazio não significa zero"
+GI_annual_175.csv,Native herbaceous & shrub,Herbáceas e arbustivas nativas,Native herbaceous & shrub,ha,"Blank means missing or not applicable, not zero / vazio não significa zero"
+GI_annual_175.csv,Pasture,Pastagem,Pasture,ha,"Blank means missing or not applicable, not zero / vazio não significa zero"
+GI_annual_175.csv,Mosaic of uses,Mosaico de usos,Mosaic of uses,ha,"Blank means missing or not applicable, not zero / vazio não significa zero"
+GI_annual_175.csv,Temporary crops,Lavouras temporárias,Temporary crops,ha,"Blank means missing or not applicable, not zero / vazio não significa zero"
+GI_annual_175.csv,Perennial crops,Lavouras perenes,Perennial crops,ha,"Blank means missing or not applicable, not zero / vazio não significa zero"
+GI_annual_175.csv,Forest plantations,Silvicultura,Forest plantations,ha,"Blank means missing or not applicable, not zero / vazio não significa zero"
+GI_annual_175.csv,Water & aquaculture,Água e aquicultura,Water & aquaculture,ha,"Blank means missing or not applicable, not zero / vazio não significa zero"
+GI_annual_175.csv,Urban area,Área urbana,Urban area,ha,"Blank means missing or not applicable, not zero / vazio não significa zero"
+GI_annual_175.csv,Other non-vegetated,Outras áreas não vegetadas,Other non-vegetated,ha,"Blank means missing or not applicable, not zero / vazio não significa zero"
+GI_annual_175.csv,Coffee ha,Área classe café,Coffee class area,ha,"Blank means missing or not applicable, not zero / vazio não significa zero"
+GI_annual_175.csv,label,Rótulo de cadastro,Registry label,text,"Blank means missing or not applicable, not zero / vazio não significa zero"
+GI_annual_175.csv,category,Categoria agregada em inglês,Aggregated category in English,category,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Links_175.csv,gi_id,Identificador interno da IG,Internal GI identifier,ID,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Links_175.csv,IBGE code,Código IBGE do município,IBGE municipality code,ID,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Links_175.csv,source,Fonte integrada do inventário,Integrated inventory source,text,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Links_175.csv,label,Rótulo de cadastro,Registry label,text,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Links_175.csv,ig_key,Chave nominal legada,Legacy name key,ID,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Links_175.csv,especie,Modalidade IP ou DO,Registration modality IP or DO,category,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Links_175.csv,produto,Produto ou serviço registrado,Registered product or service,text,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Links_175.csv,category,Categoria agregada em inglês,Aggregated category in English,category,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Links_175.csv,state-wide listing,Registro com abrangência estadual,State-wide listing,boolean,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Links_175.csv,Predominant biome,Bioma predominante do município,Predominant municipal biome,category,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,IBGE code,Código IBGE do município,IBGE municipality code,ID,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Municipality,Nome do município,Municipality name,text,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,State,UF,State abbreviation,category,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Region,Macrorregião,Macroregion,category,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,GI linked (integrated),Município vinculado a uma ou mais IGs,Municipality linked to one or more GIs,boolean,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,GI non-state-wide,"Vínculo não exclusivamente estadual, conforme original",Non-state-wide GI link as supplied,boolean,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,GI state-wide only,Somente vínculo estadual,State-wide GI link only,boolean,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,GI record count,Número de registros vinculados,Number of linked GI registrations,count,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,IGs relacionadas,Nomes das IGs vinculadas,Names of linked GIs,text,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Observed area ha,Área observada,Observed area,ha,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Forest & savanna (%),Florestas e savanas (% da área observada),Forest & savanna (% observed area),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Native herbaceous & shrub (%),Herbáceas e arbustivas nativas (% da área observada),Native herbaceous & shrub (% observed area),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Pasture (%),Pastagem (% da área observada),Pasture (% observed area),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Mosaic of uses (%),Mosaico de usos (% da área observada),Mosaic of uses (% observed area),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Temporary crops (%),Lavouras temporárias (% da área observada),Temporary crops (% observed area),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Perennial crops (%),Lavouras perenes (% da área observada),Perennial crops (% observed area),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Forest plantations (%),Silvicultura (% da área observada),Forest plantations (% observed area),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Water & aquaculture (%),Água e aquicultura (% da área observada),Water & aquaculture (% observed area),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Urban area (%),Área urbana (% da área observada),Urban area (% observed area),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Other non-vegetated (%),Outras áreas não vegetadas (% da área observada),Other non-vegetated (% observed area),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Native vegetation (%),Vegetação nativa (% da área observada),Native vegetation (% observed area),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Farming (%),Agropastoril (% da área observada),Farming (% observed area),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Native vegetation 1985 (%),Vegetação nativa 1985,Native vegetation in 1985,%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Native vegetation change (pp),Variação Vegetação nativa 2025−1985,Native vegetation change 2025−1985,pp,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Farming 1985 (%),Agropastoril 1985,Farming in 1985,%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Farming change (pp),Variação Agropastoril 2025−1985,Farming change 2025−1985,pp,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Predominant biome,Bioma predominante do município,Predominant municipal biome,category,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Coffee (%),Café (% da área observada),Coffee (% observed area),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Citrus (%),Citros (% da área observada),Citrus (% observed area),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Soybean (%),Soja (% da área observada),Soybean (% observed area),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Sugar cane (%),Cana-de-açúcar (% da área observada),Sugar cane (% observed area),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Rice (%),Arroz (% da área observada),Rice (% observed area),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Aquaculture (%),Aquicultura (% da área observada),Aquaculture (% observed area),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Mining (%),Mineração (% da área observada),Mining (% observed area),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Cotton (%),Algodão (% da área observada),Cotton (% observed area),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Shannon H,Índice de diversidade de Shannon informado,Reported Shannon diversity index,index,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Population 2022,População 2022,Population 2022,persons,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Population 2025,População 2025,Population 2025,persons,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Density 2022 (inh/km2),Densidade demográfica 2022,Density 2022 (inh/km2),inh/km²,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Urban population 2022 (%),População urbana 2022,Urban population 2022 (%),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Literacy 2022 (15+ %),Alfabetização das pessoas de 15 anos ou mais 2022,Literacy 2022 (15+ %),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Mean household income per capita 2022 (BRL/month),Renda domiciliar per capita média 2022,Mean household income per capita 2022 (BRL/month),BRL/month,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Median household income per capita 2022 (BRL/month),Renda domiciliar per capita mediana 2022,Median household income per capita 2022 (BRL/month),BRL/month,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,"Low-income residents 2022 (<=0.5 minimum wage, %)",Residentes com renda até meio salário mínimo 2022,"Low-income residents 2022 (<=0.5 minimum wage, %)",%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Employed persons 2022 (14+),Pessoas ocupadas de 14 anos ou mais 2022,Employed persons 2022 (14+),persons,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,Employment in primary sector 2022 (%),Emprego no setor primário 2022,Employment in primary sector 2022 (%),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,GVA agriculture 2021 (%),Participação agropecuária no VAB 2021,GVA agriculture 2021 (%),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,GVA industry 2021 (%),Participação indústria no VAB 2021,GVA industry 2021 (%),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,GVA services excluding public administration 2021 (%),Participação serviços exceto administração pública no VAB 2021,GVA services excluding public administration 2021 (%),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,GVA public administration 2021 (%),Participação administração pública no VAB 2021,GVA public administration 2021 (%),%,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,GDP 2023 (BRL thousand),PIB 2023,GDP 2023 (BRL thousand),thousand BRL,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Municipal_175.csv,GDP per capita 2023 (BRL),PIB per capita 2023,GDP per capita 2023 (BRL),BRL,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Registry_175.csv,gi_id,Identificador interno da IG,Internal GI identifier,ID,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Registry_175.csv,label,Rótulo de cadastro,Registry label,text,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Registry_175.csv,especie,Modalidade IP ou DO,Registration modality IP or DO,category,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Registry_175.csv,produto,Produto ou serviço registrado,Registered product or service,text,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Registry_175.csv,category,Categoria agregada em inglês,Aggregated category in English,category,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Registry_175.csv,date,Data de reconhecimento no cadastro,Registry recognition date,YYYY/MM/DD,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Update_sources.csv,gi_id,Identificador interno da IG,Internal GI identifier,ID,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Update_sources.csv,label,Rótulo de cadastro,Registry label,text,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Update_sources.csv,especie,Modalidade IP ou DO,Registration modality IP or DO,category,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Update_sources.csv,produto,Produto ou serviço registrado,Registered product or service,text,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Update_sources.csv,category,Categoria agregada em inglês,Aggregated category in English,category,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Update_sources.csv,date,Data de reconhecimento no cadastro,Registry recognition date,YYYY/MM/DD,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Update_sources.csv,uf,Siglas de unidades federativas,State abbreviations,text,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Update_sources.csv,processo,Processo INPI informado,Reported INPI process number,ID,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Update_sources.csv,source_url,URL declarada para fonte documental,Reported documentary source URL,URL,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Update_sources.csv,observacoes,Observações integrais (omitidas no DBF),Complete notes (omitted in DBF),text,"Blank means missing or not applicable, not zero / vazio não significa zero"
+Update_sources.csv,n_municipios,Número de municípios vinculados,Number of linked municipalities,count,"Blank means missing or not applicable, not zero / vazio não significa zero"

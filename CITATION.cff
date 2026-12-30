@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: Please cite this dataset and its original sources. CC BY 4.0 applies to original
+  author-owned dataset contributions and documentation; third-party terms remain applicable,
+  and software code is outside this grant. See LICENSING.md.
+title: Brazilian Geographical Indications Geospatial Database and Interactive Atlas
+type: dataset
+authors:
+- given-names: Rubmara Ketzer
+  family-names: Oliveira
+  email: rubmara@usp.br
+  orcid: https://orcid.org/0000-0001-6963-3074
+  affiliation: Department of Economics, Administration and Sociology, Luiz de Queiroz
+    College of Agriculture, University of São Paulo (ESALQ/USP)
+- given-names: Gustavo Verruma
+  family-names: Bernardi
+  email: gustavobernardi@usp.br
+  orcid: https://orcid.org/0000-0003-2614-7361
+  affiliation: Inter-Unit Graduate Program in Applied Ecology, ESALQ and CENA, University
+    of São Paulo
+version: 1.0.0
+abstract: 'Approximate simplified municipal footprints for 175 Brazilian GI registrations
+  with environmental and socioeconomic indicators, including MapBiomas Collection
+  11 annual land-cover data for 1985–2025. Not official legal boundaries. Funding:
+  São Paulo Research Foundation (FAPESP), grants 2023/10119-7, 2024/17498-6 and 2025/09147-1.
+  CC BY 4.0 covers original author-owned dataset contributions, documentation and
+  visualizations only; third-party materials and software code are excluded from this
+  grant.'
+keywords:
+- geographical indications
+- Brazil
+- territorial development
+- land use
+- MapBiomas
+doi: 10.5281/zenodo.25810482
+url: https://github.com/Rubmara/atlas-igs-brasil
+repository-code: https://github.com/Rubmara/atlas-igs-brasil
+license: CC-BY-4.0

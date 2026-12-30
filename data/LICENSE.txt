@@ -1,0 +1,31 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+Creative Commons Atribuição 4.0 Internacional
+
+Atlas das Indicações Geográficas Brasileiras | Brazilian Geographical Indications Atlas
+Version 1.0.0 | 2026
+Rubmara Ketzer Oliveira; Gustavo Verruma Bernardi
+DOI: 10.5281/zenodo.25810482
+
+PORTUGUÊS
+As contribuições originais dos autores à base (estrutura, harmonização, representações territoriais aproximadas e resultados analíticos próprios, na medida dos direitos que detêm), à documentação e às visualizações autorais são licenciadas sob Creative Commons Atribuição 4.0 Internacional (CC BY 4.0).
+Dados, documentos, imagens e outros materiais de terceiros mantêm suas próprias condições de uso; esta licença não concede direitos sobre esses materiais. O código de software e as bibliotecas não estão abrangidos por esta concessão; as licenças de componentes de terceiros permanecem aplicáveis.
+Na reutilização abrangida pela licença, atribua os autores, identifique a versão e o DOI, informe a licença e indique modificações. Cite também as fontes institucionais pertinentes conforme seus próprios termos. A atribuição não implica endosso dos autores.
+Texto jurídico oficial: https://creativecommons.org/licenses/by/4.0/legalcode
+Resumo: https://creativecommons.org/licenses/by/4.0/deed.pt-br
+
+ENGLISH
+The authors’ original contributions to the dataset (structure, harmonization, approximate territorial representations and original analytical results, to the extent of the rights they hold), documentation and original visualizations are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+Third-party data, documents, images and other materials remain subject to their own terms; this license does not grant rights in those materials. Software code and libraries are outside this grant; existing third-party component licenses continue to apply.
+For reuse covered by the license, credit the authors, identify the version and DOI, include the license notice and indicate modifications. Also cite relevant institutional sources under their own terms. Attribution does not imply endorsement by the authors.
+Official legal terms: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary: https://creativecommons.org/licenses/by/4.0/
+
+Citação recomendada / Recommended citation:
+Oliveira, R. K., & Bernardi, G. V. (2026). Brazilian Geographical Indications Geospatial Database and Interactive Atlas (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25810482
+
+Condições das fontes / Source-specific terms:
+https://github.com/Rubmara/atlas-igs-brasil/blob/main/LICENSING.md
+https://github.com/Rubmara/atlas-igs-brasil/blob/main/metadata/SOURCES.md
+
+Geometrias aproximadas, não delimitações oficiais.
+Approximate territorial footprints, not official legal boundaries.

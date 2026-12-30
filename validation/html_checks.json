@@ -1,0 +1,10 @@
+{
+  "javascript_syntax_check": "PASS (both inline JS blocks)",
+  "embedded_json_parse": "PASS",
+  "relative_download_files": "PASS (7 files; identical to data copies, including citation and license)",
+  "source_csv_and_geojson_byte_identity": "PASS",
+  "browser_interactive_test": "NOT RUN — Chromium executable unavailable; live interactivity and deployment not verified",
+  "citation_yaml_parse": "PASS (CITATION.cff; author identifiers, version, DOI and scoped CC-BY-4.0 notice synchronized)",
+  "embedded_scripts_byte_identity": "PASS (all original scripts and embedded JSON unchanged)",
+  "license_notice": "PASS (root, citation, metadata, standalone Shapefile ZIP, GeoPackage and HTML download copies synchronized)"
+}

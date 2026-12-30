@@ -1,0 +1,80 @@
+{
+  "registrations": 175,
+  "modalities": {
+    "IP": 140,
+    "DO": 35
+  },
+  "categories": 13,
+  "territorial_sources": {
+    "CET": 158,
+    "SEBRAE": 10,
+    "INPI": 6,
+    "MAPA": 1
+  },
+  "geometry_types": {
+    "Polygon": 157,
+    "MultiPolygon": 18
+  },
+  "unique_gi_municipality_pairs": 2405,
+  "distinct_linked_municipalities": 1946,
+  "municipalities_multiple_GIs": 370,
+  "distinct_municipal_sets": 166,
+  "municipalities_total": 5570,
+  "unlinked_municipalities": 3624,
+  "annual_gi_rows": 7175,
+  "annual_years": [
+    1985,
+    2025
+  ],
+  "comparison_rows": 82,
+  "missing_geospatial_fields": {
+    "legal_km2": 174,
+    "data_concessao": 170
+  },
+  "missing_municipal_fields": {
+    "IGs relacionadas": 3624,
+    "Population 2022": 1,
+    "Density 2022 (inh/km2)": 1,
+    "Urban population 2022 (%)": 1,
+    "Literacy 2022 (15+ %)": 1,
+    "Mean household income per capita 2022 (BRL/month)": 1,
+    "Median household income per capita 2022 (BRL/month)": 1,
+    "Low-income residents 2022 (<=0.5 minimum wage, %)": 1,
+    "Employed persons 2022 (14+)": 1,
+    "Employment in primary sector 2022 (%)": 1,
+    "GVA agriculture 2021 (%)": 1,
+    "GVA industry 2021 (%)": 1,
+    "GVA services excluding public administration 2021 (%)": 1,
+    "GVA public administration 2021 (%)": 1,
+    "GDP 2023 (BRL thousand)": 1,
+    "GDP per capita 2023 (BRL)": 1
+  },
+  "missing_municipality_gdp": [
+    {
+      "IBGE code": 5101837,
+      "Municipality": "Boa Esperança do Norte"
+    }
+  ],
+  "atlas_geojson_exact_match": true,
+  "atlas_links_exact_pairs": true,
+  "atlas_annual_area_series_match": true,
+  "cross_table_max_absolute_difference": {
+    "nat1985": 5.8934794822107506e-09,
+    "nat2025": 1.1166919833272004e-08,
+    "farm2025": 7.356462106145045e-09,
+    "obs_ha": 4.954636096954346e-07
+  },
+  "notes_exceeding_254_utf8_bytes": [
+    "CET066",
+    "CET076",
+    "CET114",
+    "CET126",
+    "CET127",
+    "CET130",
+    "CET131",
+    "CET132",
+    "CET133",
+    "CET167",
+    "INPI173"
+  ]
+}
